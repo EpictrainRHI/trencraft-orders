@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RBRC — Trencraft Orders</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="brand">
+    <div class="crest" aria-hidden="true">
+      <!-- Simple heraldic crest SVG for RBRC -->
+      <svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img">
+        <rect width="64" height="64" rx="8" fill="#fff" stroke="#111" />
+        <path d="M16 44c8-12 24-12 32 0v8H16v-8z" fill="#111" opacity="0.9"/>
+        <rect x="28" y="14" width="8" height="18" fill="#111" />
+        <circle cx="32" cy="10" r="6" fill="#111" />
+      </svg>
+    </div>
+    <div class="brand-text">
+      <h1>Royal Beatown Railway Company</h1>
+      <p class="subtitle">Official Trencraft Mod Train Orders — Formal RBRC Quotation System</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="articles">
+      <h2>Available Blocks</h2>
+      <div id="articles-list" class="grid"></div>
+    </section>
+
+    <aside id="quote">
+      <h2>Quote</h2>
+      <div id="quote-items"></div>
+      <div class="quote-total">Total: <span id="quote-total">0.00</span> ⛂</div>
+      <div class="quote-actions">
+        <button id="export-quote">Export JSON</button>
+        <button id="print-quote">Print</button>
+        <button id="clear-quote">Clear</button>
+      </div>
+      <footer class="credits">
+        <small>Images: Unsplash (royalty-free). RBRC branding — Royal Beatown Railway Company.</small>
+      </footer>
+    </aside>
+  </main>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
